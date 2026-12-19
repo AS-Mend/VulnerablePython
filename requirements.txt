@@ -1,7 +1,7 @@
 django==1.11.29  
 requests==2.18.4  
 flask==0.12.4  
-pyyaml==3.13  
+pyyaml==6.0.5  
 beautifulsoup4==4.6.3  
 paramiko==2.4.2  
 pycrypto==2.6.1  
